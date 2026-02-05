@@ -1,0 +1,25 @@
+{ "modules_preproc": ["load_ncdf"],
+  "modules_process": ["iceflow"],
+  "modules_postproc": [],
+
+  "lncd_input_file": "../../../get_data/input_saved_none.nc",
+
+  "iflo_save_model": true,
+
+  "iflo_run_data_assimilation": true,
+  "opti_nbitmax": 1000,
+
+  "opti_control": ["thk"],
+  "opti_cost": ["velsurf","icemask"],
+  "opti_uniformize_thkobs": false,
+  "fix_opti_normalization_issue":true,
+
+  "opti_convexity_weight": 0,
+  "opti_smooth_anisotropy_factor": 0.1,
+  "opti_regu_param_thk": 0.6,
+
+  "opti_vars_to_save": ["usurf", "usurfobs", "thk", "slidingco", "velsurf_mag", "velsurfobs_mag",  "uvelsurf", "uvelsurfobs", "vvelsurf", "vvelsurfobs", "divflux", "icemask", "icemaskobs", "arrhenius", "thkobs", "thkobs_test", "dhdt"],
+  
+  "opti_plot2d_live": false,
+  "opti_plot2d": false
+}

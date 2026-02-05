@@ -1,0 +1,19 @@
+{
+  "modules_preproc": ["oggm_shop","custom_thkobs"],
+  "modules_process": [],
+  "modules_postproc": [],
+  
+  "oggm_RGI_version" : 6,
+  "oggm_RGI_ID": "RGI60-15.03422",
+  "oggm_thk_source": "millan_ice_thickness",
+  "oggm_incl_glathida": false,
+  "oggm_remove_RGI_folder": false,
+  "oggm_preprocess": true,
+  "smooth_obs_vel": false,
+  "cthk_smooth_obs_vel_filtersize": 3,
+  "cthk_thkobs_find_method": "RGIId",
+  "cthk_profiles_constrain": [],
+  "cthk_profiles_test": ["A","B","C","D","E","F","G","H","I","J","K","L","M","N","O","P","Q","R","S","T","U","V","W"],
+  "cthk_path_thkobs": "/home/path/to/DATA/Nepal_survey_thickness_final/Nepal2019_new_GS.zip",
+  "cthk_new_filename_suffix": "smoothvel"
+  }

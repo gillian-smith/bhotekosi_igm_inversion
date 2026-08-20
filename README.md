@@ -16,7 +16,7 @@ cd ..
 Clone this repo:
 ```bash
 git clone https://github.com/gillian-smith/bhotekosi_igm_inversion.git
-cd bhotekosi
+cd bhotekosi_igm_inversion
 ```
 
 You can then either run `run_all.sh` or run experiments individually. It should not be necessary to run anything in `get_data` as the input files (`.nc`) are already there.

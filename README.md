@@ -5,7 +5,7 @@ Install IGM (v2.2.3):
 ```bash
 git clone https://github.com/gillian-smith/igm.git
 cd igm
-git checkout tags/v2.2.3-ext
+git checkout tags/v2.2.3-ext.1
 conda create --name igm python=3.10
 conda activate igm
 pip install -e .
@@ -15,7 +15,7 @@ cd ..
 
 Clone this repo:
 ```bash
-git clone https://github.com/gillian-smith/bhotekosi.git
+git clone https://github.com/gillian-smith/bhotekosi_igm_inversion.git
 cd bhotekosi
 ```
 
